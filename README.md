@@ -1,5 +1,4 @@
 
-Thanks for Downlaoding!
 Enjoy!
 
 All art made in LibreSprite
